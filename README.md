@@ -92,6 +92,7 @@ EBiM-SN-2027-Learning-Journey/
 - 好奇心很重的菜鳥小白一個
 - 做過晶圓缺陷辨識之專題，並投稿研討會
 - 具有一定的基礎程式能力(c++/python)
+- 7年沒碰英文
   
 ## 🏆 競賽資訊 Competition Information
 
