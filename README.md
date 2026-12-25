@@ -87,4 +87,4 @@ EBiM-SN-2027-Learning-Journey/
 
 - 競賽名稱：EBiM-SN 2027 台灣大專院校具身雙臂操作競賽
 - 研究領域：Embodied AI & Bimanual Manipulation
-- 官方網站：[EBiM-SN
+- 官方網站：[EBiM-SN]
