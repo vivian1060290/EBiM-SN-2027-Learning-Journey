@@ -6,6 +6,7 @@
 
 > Documenting my learning journey in Embodied AI, robotics simulation, and autonomous manipulation.
 
+> 2026/12/24 開始報名
 ---
 
 ## 📌 專案介紹 About This Project
@@ -49,6 +50,8 @@ This repository documents my personal learning journey through EBiM-SN 2027, foc
 | 06 | 競賽實驗與測試 | 尚未開始 |
 | 07 | 最終成果與心得 | 尚未開始 |
 
+> 希望可以進決賽繼續學習啦@@
+
 ## 📂 資料夾架構 Repository Structure
 
 ```text
@@ -81,8 +84,15 @@ EBiM-SN-2027-Learning-Journey/
 
 | 日期 | 學習主題 | 紀錄 |
 |---|---|---|
-| 2026/12 | GitHub 專案建立 | 建立個人學習歷程與資料架構 |
+| 2026/12/25 | GitHub 專案建立 | 建立個人學習歷程與資料架構 |
 
+## 參賽背景
+目前就讀大學四年級
+- 前陣子參加了機器人開發-一日體驗營[雲林場]
+- 好奇心很重的菜鳥小白一個
+- 做過晶圓缺陷辨識之專題，並投稿研討會
+- 具有一定的基礎程式能力(c++/python)
+  
 ## 🏆 競賽資訊 Competition Information
 
 - 競賽名稱：EBiM-SN 2027 台灣大專院校具身雙臂操作競賽
